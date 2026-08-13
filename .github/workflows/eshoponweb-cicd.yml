@@ -6,11 +6,11 @@ on: [push, workflow_dispatch]
 
 #Environment variables https://docs.github.com/en/actions/learn-github-actions/environment-variables
 env:
-  RESOURCE-GROUP: rg-lab07
-  LOCATION: southcentralus
+  RESOURCE-GROUP: Aula1
+  LOCATION: brazilsouth
   TEMPLATE-FILE: .azure/bicep/webapp.bicep
-  SUBSCRIPTION-ID: e788df9b-c8c6-43e5-8a01-037e2c5bba4d
-  WEBAPP-NAME: eShopOnWebleoss001
+  SUBSCRIPTION-ID: fffeedd2-29ea-4708-bf2d-c61fe91dfb0e
+  WEBAPP-NAME: eshoponweb-lucas-fiap
 
 
 jobs:
